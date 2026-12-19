@@ -10,8 +10,8 @@
 A reproducible four-notebook study comparing **15 conventional URL features** against **25 URL + HTML registered-domain-consistency features** using PhreshPhish v1.0.1.
 
 [![Notebook 4](https://img.shields.io/badge/Kaggle-Final%20Evaluation-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=162638)](https://www.kaggle.com/code/MahfuzPat/04-final-temporal-evaluation-and-interpretation)
-[![Evidence](https://img.shields.io/badge/Evidence-FULL%20Complete-10B981?style=for-the-badge&labelColor=162638)](Results/Notebook%204/manifests/manifest_nb04.json)
-[![Results](https://img.shields.io/badge/Results-Thesis%20Report-7DD3FC?style=for-the-badge&labelColor=162638)](Results/Notebook%204/reports/final_result_values_for_thesis.md)
+[![Evidence]()
+[![Results]()
 
 **4 notebooks** · **5 frozen model configurations** · **168,060 official-test examples** · **30 research figures**
 
