@@ -215,7 +215,7 @@ This is an **MSc Computer Science research implementation** rather than a commer
 
 <div align="center">
 
-**[Md. Akibul Hasan Arman](https://github.com/MahfuzPat)** · [Kaggle final notebook](https://www.kaggle.com/code/MahfuzPat/04-final-temporal-evaluation-and-interpretation)
+**[Mahfuz Patwary](https://github.com/MahfuzPat)** · [Kaggle final notebook](https://www.kaggle.com/code/MahfuzPat/04-final-temporal-evaluation-and-interpretation)
 
 ---
 
