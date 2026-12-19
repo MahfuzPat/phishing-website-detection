@@ -9,7 +9,7 @@
 
 A reproducible four-notebook study comparing **15 conventional URL features** against **25 URL + HTML registered-domain-consistency features** using PhreshPhish v1.0.1.
 
-[![Notebook 4](https://img.shields.io/badge/Kaggle-Final%20Evaluation-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=162638)](https://www.kaggle.com/code/abarman79/04-final-temporal-evaluation-and-interpretation)
+[![Notebook 4](https://img.shields.io/badge/Kaggle-Final%20Evaluation-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white&labelColor=162638)](https://www.kaggle.com/code/MahfuzPat/04-final-temporal-evaluation-and-interpretation)
 [![Evidence](https://img.shields.io/badge/Evidence-FULL%20Complete-10B981?style=for-the-badge&labelColor=162638)](Results/Notebook%204/manifests/manifest_nb04.json)
 [![Results](https://img.shields.io/badge/Results-Thesis%20Report-7DD3FC?style=for-the-badge&labelColor=162638)](Results/Notebook%204/reports/final_result_values_for_thesis.md)
 
@@ -59,9 +59,9 @@ flowchart TD
 | Stage | Notebook | What it delivers | Kaggle |
 |---|---|---|---|
 | **01 · Audit** | [Data audit & URL features](notebooks/01_data_audit_and_url_features.ipynb) | Data integrity, chronological description, 15 URL features, F01–F07 | — |
-| **02 · Enrich** | [HTML consistency features](notebooks/02-html-domain-consistency-features.ipynb) | Offline extraction, 10 retained HTML features, F08–F12 | [Open](https://www.kaggle.com/code/abarman79/02-html-domain-consistency-features) |
-| **03 · Freeze** | [Temporal validation and model selection](notebooks/03_temporal_validation_and_model_selection.ipynb) | Later-date validation, fixed model choices, refit on official train, F13–F18 | [Open](https://www.kaggle.com/code/abarman79/03-temporal-validation-and-model-selection) |
-| **04 · Test** | [Final evaluation and interpretation](notebooks/04_final_temporal_evaluation_and_interpretation.ipynb) | Frozen-model holdout evaluation, inferential tests, explanations, F19–F30 | [Open](https://www.kaggle.com/code/abarman79/04-final-temporal-evaluation-and-interpretation) |
+| **02 · Enrich** | [HTML consistency features](notebooks/02-html-domain-consistency-features.ipynb) | Offline extraction, 10 retained HTML features, F08–F12 | [Open](https://www.kaggle.com/code/MahfuzPat/02-html-domain-consistency-features) |
+| **03 · Freeze** | [Temporal validation and model selection](notebooks/03_temporal_validation_and_model_selection.ipynb) | Later-date validation, fixed model choices, refit on official train, F13–F18 | [Open](https://www.kaggle.com/code/MahfuzPat/03-temporal-validation-and-model-selection) |
+| **04 · Test** | [Final evaluation and interpretation](notebooks/04_final_temporal_evaluation_and_interpretation.ipynb) | Frozen-model holdout evaluation, inferential tests, explanations, F19–F30 | [Open](https://www.kaggle.com/code/MahfuzPat/04-final-temporal-evaluation-and-interpretation) |
 
 The four committed run manifests report **FULL** execution. Notebook 1 is ready for 2; Notebook 2 is ready for 3; Notebook 3 is ready for 4. Notebook 4 reports `official_test_evaluated=true`, `full_complete=true`, and `blockers=[]`. Notebook 4 has **15 physical cells**.
 
@@ -215,7 +215,7 @@ This is an **MSc Computer Science research implementation** rather than a commer
 
 <div align="center">
 
-**[Md. Akibul Hasan Arman](https://github.com/abarman079)** · [Kaggle final notebook](https://www.kaggle.com/code/abarman79/04-final-temporal-evaluation-and-interpretation)
+**[Md. Akibul Hasan Arman](https://github.com/MahfuzPat)** · [Kaggle final notebook](https://www.kaggle.com/code/MahfuzPat/04-final-temporal-evaluation-and-interpretation)
 
 ---
 
